@@ -48,8 +48,12 @@
   "differential": {
     "element": [
       {
-        "id": "Observation",
-        "path": "Observation"
+        "id": "Observation.code",
+        "path": "Observation.code",
+        "binding": {
+          "strength": "required",
+          "valueSet": "http://hl7.eu/fhir/ig/gk/ValueSet/ValueSet-labTest-eu-gk"
+        }
       }
     ]
   }
