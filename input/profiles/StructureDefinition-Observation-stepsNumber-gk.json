@@ -1,12 +1,12 @@
 {
   "resourceType": "StructureDefinition",
-  "id": "Observation-fpg-gk",
-  "url": "http://hl7.eu/fhir/ig/gk/StructureDefinition/Observation-fpg-gk",
+  "id": "Observation-stepsNumber-gk",
+  "url": "http://hl7.eu/fhir/ig/gk/StructureDefinition/Observation-stepsNumber-gk",
   "version": "0.1.0",
-  "name": "FastingPlasmaGlucoseGK",
-  "title": "Fasting plasma glucose (Gatekeeper)",
+  "name": "StepsNumberGK",
+  "title": "Steps Number(Gatekeeper)",
   "status": "active",
-  "description": "This profile defines how to represent Fasting plasma glucose observations in FHIR using a standard LOINC code and UCUM units of measure.",
+  "description": "This profile defines how to represent Number of Steps measures Observation in FHIR using a standard LOINC code and UCUM units of measure.",
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -52,7 +52,7 @@
         "path": "Observation.code",
         "binding": {
           "strength": "required",
-          "valueSet": "http://hl7.eu/fhir/ig/gk/ValueSet/ValueSet-fastingPlasmaGlucose-eu-gk"
+          "valueSet": "http://hl7.eu/fhir/ig/gk/ValueSet/ValueSet-steps-gk"
         }
       },
       {
